@@ -1,0 +1,8 @@
+[19:34:23.373] VS Code version: 1.151.1
+[19:34:23.373] Remote-SSH version: remote-ssh@0.128.0
+[19:34:23.380] SSH Resolver called for "ssh-remote+vm", attempt 1
+[19:34:23.399] SSH Resolver called for host: vm
+[19:34:23.929] stderr> Authenticated to 127.0.0.1 ([127.0.0.1]:32374) using "publickey".
+[19:34:37.753] [server] [19:34:31] Extension host agent started.
+[19:34:37.835] [server] [19:34:31] [<unknown>][8ade5cc8][ManagementConnection] New connection established.
+[19:34:37.877] [server] [19:34:31] [<unknown>][72a8934c][ExtensionHostConnection] New connection established.

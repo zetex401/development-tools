@@ -1,0 +1,9 @@
+sleep 60, PID 380
+wait завершён через 60 с. Список файлов:
+delay.sh
+marco.sh
+random.sh
+recent.sh
+retry.sh
+wait.sh
+pidwait завершён

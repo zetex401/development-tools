@@ -1,0 +1,8 @@
+Host vm
+    HostName 127.0.0.1
+    Port 2222
+    User student
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+    LocalForward 9999 localhost:8888
+    ExitOnForwardFailure yes

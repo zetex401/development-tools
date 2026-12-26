@@ -1,0 +1,6 @@
+   4260 student     20   0  3620   384   384 R  90.0  0.0  0:01.64 stress -c 3 -t 6
+   4259 student     20   0  3620   384   384 R  45.0  0.0  0:00.92 stress -c 3 -t 6
+   4261 student     20   0  3620   384   384 R  45.0  0.0  0:01.05 stress -c 3 -t 6
+pid 4259's current affinity list: 0,2
+pid 4260's current affinity list: 0,2
+pid 4261's current affinity list: 0,2

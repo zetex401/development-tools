@@ -1,0 +1,13 @@
+Result: -122140.186478
+
+ Performance counter stats for './slow':
+
+           1994.30 msec task-clock:u                     #    0.909 CPUs utilized
+                71      page-faults:u                    #   35.601 /sec
+                 0      context-switches:u               #    0.000 /sec
+                 0      cpu-migrations:u                 #    0.000 /sec
+
+       2.194753423 seconds time elapsed
+
+       1.994579000 seconds user
+       0.000000000 seconds sys

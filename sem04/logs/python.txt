@@ -1,0 +1,5 @@
+openat(AT_FDCWD, "/usr/lib/python3.12/encodings/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/usr/lib/python3.12/encodings/__pycache__/aliases.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "/usr/lib/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "./merge_sort.py", O_RDONLY|O_CLOEXEC) = 3
+openat(AT_FDCWD, "./merge_sort.py", O_RDONLY) = 3

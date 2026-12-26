@@ -1,0 +1,26 @@
+=================================================================
+==4083==ERROR: AddressSanitizer: heap-use-after-free on address 0x503000000040 at pc 0x5ff72caf92d8 bp 0x7ffe691e48f0 sp 0x7ffe691e48e0
+WRITE of size 1 at 0x503000000040 thread T0
+    #0 0x5ff72caf92d7 in main ./uaf.c:13
+    #1 0x7a8af9a2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 328820b908de8ea1ef79afa8995e302e819163d7)
+    #2 0x7a8af9a2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 328820b908de8ea1ef79afa8995e302e819163d7)
+    #3 0x5ff72caf9184 in _start (./bad+0x1184) (BuildId: 9ba3057a6ca5828911a595bced546d220e0d3a16)
+
+0x503000000040 is located 0 bytes inside of 32-byte region [0x503000000040,0x503000000060)
+freed by thread T0 here:
+    #0 0x7a8af9efc4d8 in free ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:52
+    #1 0x5ff72caf92a3 in main ./uaf.c:11
+    #2 0x7a8af9a2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 328820b908de8ea1ef79afa8995e302e819163d7)
+    #3 0x7a8af9a2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 328820b908de8ea1ef79afa8995e302e819163d7)
+    #4 0x5ff72caf9184 in _start (./bad+0x1184) (BuildId: 9ba3057a6ca5828911a595bced546d220e0d3a16)
+
+previously allocated by thread T0 here:
+    #0 0x7a8af9efd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x5ff72caf925e in main ./uaf.c:6
+    #2 0x7a8af9a2a1c9  (/lib/x86_64-linux-gnu/libc.so.6+0x2a1c9) (BuildId: 328820b908de8ea1ef79afa8995e302e819163d7)
+    #3 0x7a8af9a2a28a in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2a28a) (BuildId: 328820b908de8ea1ef79afa8995e302e819163d7)
+    #4 0x5ff72caf9184 in _start (./bad+0x1184) (BuildId: 9ba3057a6ca5828911a595bced546d220e0d3a16)
+
+SUMMARY: AddressSanitizer: heap-use-after-free ./uaf.c:13 in main
+Hello, world!
+Jello, world!

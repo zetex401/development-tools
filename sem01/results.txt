@@ -1,0 +1,201 @@
+
+[01] Оболочка
+/bin/bash
+Bash 5.2.21(1)-release, 2026-12-26
+PRETTY_NAME="Ubuntu 24.04.1 LTS"
+
+[02] Корневой каталог
+total 3056
+lrwxrwxrwx   1 root root       7 Apr 22  2024 bin -> usr/bin
+drwxr-xr-x   2 root root    4096 Feb 26  2024 bin.usr-is-merged
+drwxr-xr-x   2 root root    4096 Apr 22  2024 boot
+drwxr-xr-x  15 root root    3860 Dec 26  2026 dev
+
+[03] Шаблоны
+*.txt
+a.txt
+b.txt
+c.txt
+file1.txt
+file10.txt
+file2.txt
+file?.txt
+file1.txt
+file2.txt
+{a,b,c}.txt
+a.txt
+b.txt
+c.txt
+
+[04] Кавычки
+Цена: 5$!
+Вторая строка
+
+[05] Потоки
+Код ls: 2
+ls: cannot access '/nonexistent': No such file or directory
+Проверено: stdout и stderr записаны отдельно и вместе.
+
+[06] Условное создание каталога
+Каталог создан. При повторе mkdir пропущен.
+
+[07] Встроенная команда cd
+cd is a shell builtin
+В дочерней оболочке: patterns
+В родительской оболочке каталог остался прежним.
+
+[08] Проверка файла
+Файл найден: мой файл.txt
+Обычный файл не найден: missing.txt
+
+[09] Право запуска
+-rw-r--r-- 1 student student 256 Dec 26 19:22 check.sh
+run.sh: line 79: ./check.sh: Permission denied
+Код до chmod: 126
+-rwxr-xr-x 1 student student 256 Dec 26 19:22 check.sh
+Файл найден: мой файл.txt
+Код после chmod: 0
+
+[10] Трассировка
++ price=150
++ count=3
++ total=450
++ echo 'Итого: 450'
+Итого: 450
+
+[11] Резервная копия
+notes_2026-12-26.txt совпадает с оригиналом
+
+[12] Запуск до первого сбоя
+Журнал: test_runs_1798294938_EBCFIw
+Попытка 1: успех
+Попытка 2: успех
+Попытка 3: ошибка (код 7)
+Тестовый сбой на третьем запуске
+
+[13] Расширения в домашнем каталоге
+    983 py
+    978 pyc
+     45 body
+     21 txt
+     16 typed
+
+[14] Строки в скриптах
+  14 ./check copy.sh
+  14 ./check.sh
+  15 ./demo-test.sh
+  31 ./flaky.sh
+ 140 ./run.sh
+   6 ./trace.sh
+ 220 total
+
+[15] Лекции 2026 года
+9
+
+[16] Имена при version > 6
+Adeel Solangi
+Aamir Solangi
+Adil Eli
+Adil Abro
+Antía Sixirei
+Aygul Mutellip
+Celtia Anes
+George Mifsud
+Dialè Meso
+Doreen Bartolo
+Ali Ayaz
+Guzelnur Polat
+John Falzon
+Marcos Amboade
+Shafqat Memon
+Meladi Papo
+Sabela Veloso
+Madule Ledimo
+Philip Camilleri
+Hunadi Makgatho
+Charmaine Abela
+Tumelò Letamo
+Tegra Núnez
+Dilnur Qeyser
+Iago Peirallo
+Josephine Balzan
+Mmathabò Mojapelo
+Kgabo Lerumo
+Lawrence Scicluna
+Joseph Grech
+Lesetja Theko
+Martiño Arxíz
+Malehumò Ledwaba
+Lajwanti Kumari
+Maria Sammut
+Matome Molamo
+Noa Ervello
+sayama Amir
+Mariña Quintá
+Memet Tursun
+Rashid Rajput
+Nicholas Micallef
+Peter Zammit
+Maname Mohlare
+Tshepè Mobu
+Monica Lohana
+Joanne Scerri
+Ratanang Maphutha
+Thobile Mbele
+Kristján Kristjánsson
+Stefán Stefánsson
+Preeti Rajdan
+Sanjay Trivedi
+Damir Benic
+Sigrún Kristjánsdóttir
+Rajesh Santoshi
+Mxolisi Mhlongo
+Monty Dubey
+Richa Choukse
+Ingibjörg Ólafsdóttir
+Mogorosi Bakwena
+Ronak Gupta
+Chetana Hegde
+Mohan Pandey
+Haris Osmanovic
+Kenosi Kwenaemang
+Adnan Spahic
+Kabelo Morwe
+Einar Einarsson
+Sigríður Einarsdóttir
+Sonu Jain
+Boitumelo Ngwako
+Modise Tau
+Gunnar Gunnarsson
+Kgosietsile Bogatsu
+Monika Nayak
+Lucky Shastry
+Raju Rathore
+Meenakshi Benjaree
+Samir Simic
+Prashant Chourey
+Prakash Malviya
+Ivana Kalic
+Denis Terzic
+Bukhosi Bhengu
+Siyabonga Sithole
+Rohini Vasav
+Sunil Kapoor
+Zamokuhle Zulu
+Всего: 89
+
+[17] Фильтр и перестановка
+y 150 b
+z 200 c
+
+[18] Частота команд Bash
+    197 ls
+    151 cd
+     82 git
+     42 cat
+     37 nano
+     25 echo
+     18 python3
+     12 chmod
+     11 sudo
+     11 shellcheck

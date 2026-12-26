@@ -1,0 +1,11 @@
+Benchmark 1: ./slow
+  Time (mean ± σ):      2.284 s ±  0.094 s    [User: 2.075 s, System: 0.000 s]
+  Range (min … max):    2.195 s …  2.418 s    5 runs
+
+Benchmark 2: ./fast
+  Time (mean ± σ):      24.5 ms ±   1.0 ms    [User: 20.7 ms, System: 0.2 ms]
+  Range (min … max):    23.0 ms …  25.8 ms    5 runs
+
+Summary
+  ./fast ran
+   93.35 ± 5.47 times faster than ./slow

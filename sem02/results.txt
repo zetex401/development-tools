@@ -1,0 +1,57 @@
+1. Аргументы и окружение
+rm: invalid option -- 'm'
+Try 'rm ./-myfile' to remove the file '-myfile'.
+Try 'rm --help' for more information.
+Код rm: 1
+total 8.0K
+drwx------ 3 student student 4.0K Dec 26 19:28 ..
+drwxr-xr-x 2 student student 4.0K Dec 26 19:28 .
+-rw-r--r-- 1 student student    0 Dec 26 19:28 .hidden
+-rw-r--r-- 1 student student 1.2M Dec 26 19:28 data
+diff: 1
+2. Функции
+После polo: test dir
+3. Код возврата
+Попыток до ошибки: 85
+stdout: Something went wrong
+stderr: The error was using magic numbers
+Журнал: ./attempts.gPZrFu
+4. Управление процессами
+$ sleep 10000
+^Z
+[1]+  Stopped                 sleep 10000
+$ bg
+[1]+ sleep 10000 &
+$ jobs -l
+[1]+  1276 Running                 sleep 10000 &
+$ pgrep -P "$$" -lfx "sleep 10000"
+1276 sleep
+$ pkill -P "$$" -fx "sleep 10000"
+[1]+  Terminated              sleep 10000
+$ jobs
+$
+5. Файлы по времени
+./sub/new\ file
+./sub/middle
+./old
+6. tmux
+0: bash- (2 panes) [80x24] [layout 8205,80x24,0,0{40x24,0,0,0,39x24,41,0,1}] @0
+1: bash* (1 panes) [80x24] [layout b25f,80x24,0,0,2] @1 (active)
+on
+7. Алиасы и dotfiles
+5 cd […]
+5 shellcheck […]
+6 git […]
+8 nano […]
+8 nano […]
+9 python3 […]
+13 cd […]
+16 git […]
+18 cd […]
+114 ls […]
+Подключён .tmux.conf
+Подключён .bash_aliases
+Сохранён существующий .tmux.conf
+Сохранён существующий .bash_aliases
+alias dc='cd'
+dc: OK

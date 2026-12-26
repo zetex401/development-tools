@@ -1,0 +1,15 @@
+Breakpoint 1, main () at corruption.c:25
+25	    int after = students[1].id;
+(rr) $1 = 1007
+(rr) Hardware watchpoint 2: students[1].id
+(rr) Continuing.
+
+Hardware watchpoint 2: students[1].id
+
+Old value = 1007
+New value = 1002
+0x000063e4df26f1b4 in curve_scores (index=0, bonus=5) at corruption.c:18
+18	        scores[i] += bonus;
+(rr) $2 = 3
+(rr) $3 = 1002
+Second ID: 1002 -> 1002

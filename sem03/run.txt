@@ -1,0 +1,12 @@
+$ hostname
+[имя компьютера скрыто]
+$ whoami
+student
+$ pwd
+/home/student/sem03
+$ python3 --version
+Python 3.12.3
+$ cat main.py
+print("Hello from server")
+$ python3 main.py
+Hello from server
